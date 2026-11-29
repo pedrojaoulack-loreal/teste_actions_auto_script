@@ -10895,3 +10895,4 @@ Dados coletados em: 2026-11-28 19:22:06.513656
 Dados coletados em: 2026-11-29 00:57:17.391045
 Dados coletados em: 2026-11-29 08:16:55.200715
 Dados coletados em: 2026-11-29 17:19:45.310117
+Dados coletados em: 2026-11-29 23:32:05.924504
