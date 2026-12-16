@@ -10926,3 +10926,4 @@ Dados coletados em: 2026-12-13 18:41:01.035424
 Dados coletados em: 2026-12-14 08:24:25.074300
 Dados coletados em: 2026-12-15 05:56:01.608455
 Dados coletados em: 2026-12-16 01:48:00.552992
+Dados coletados em: 2026-12-16 13:00:14.617810
